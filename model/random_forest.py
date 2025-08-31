@@ -527,15 +527,3 @@ class RandomForest:
             supports.append(np.sum(y_true == c))
 
         return np.average(f1s, weights = supports)
-
-
-
-
-
-
-
-
-        
-        
-
-
